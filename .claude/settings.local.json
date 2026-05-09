@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Test-Path *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\\" | Where-Object { $_.Name -match 'node|npm|python|uv|Programs' } | Select-Object Name)",
+      "PowerShell([System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) -split ';'; [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\) -split ';')",
+      "PowerShell(cat \"$env:USERPROFILE\\\\.claude\\\\claude_desktop_config.json\" 2>$null; if \\(-not $?\\) { echo \"找不到 claude_desktop_config.json\" }; cat \"$env:USERPROFILE\\\\.claude\\\\settings.json\" 2>$null)",
+      "PowerShell(python -c \"import playwright; print\\('ok'\\)\" 2>&1)",
+      "PowerShell(py *)",
+      "PowerShell(node --version 2>&1; npx --version 2>&1)",
+      "Skill(update-config)",
+      "Skill(schedule)",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}

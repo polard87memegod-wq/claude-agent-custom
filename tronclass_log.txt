@@ -1,0 +1,4 @@
+生成式人工智慧: 擴散模型: Forward/Reverse Process、Denoising、Latent Diffusion Model架構、CLIP 文本編碼。
+英語語言學概論: Ch. 13 First language acquisition
+Ch. 14 Second language acquisition
+Email 送出
