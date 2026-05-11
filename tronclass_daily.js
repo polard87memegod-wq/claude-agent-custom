@@ -2,7 +2,7 @@ const { chromium } = require('playwright');
 const nodemailer = require('nodemailer');
 
 const GMAIL_USER = 'polard87memegod@gmail.com';
-const GMAIL_APP_PASS = 'ncnp uehd zbsw jamg';
+const GMAIL_APP_PASS = process.env.GMAIL_APP_PASS || 'ncnp uehd zbsw jamg';
 const TO_EMAIL = 'polard87memegod@gmail.com';
 
 // weekday: 1=一, 2=二, 3=三, 5=五
@@ -13,13 +13,15 @@ const SCHEDULE = {
   ],
   2: [
     { name: '英語會話（二）(Ｂ組)',              url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BEN20402.html' },
-    { name: '英文寫作（二）(Ｂ組)',              url: '' },
+    { name: '英文寫作（二）(Ｂ組)',              url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BEN56202.html' },
     { name: '英美兒童文學中的當代趨向(Ｂ組)',    url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BEN52702.html' },
   ],
   3: [
-    { name: '英美小說選讀',       url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BEN21301.html' },
-    { name: '飲食文學批判研究',    url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BEN25801.html' },
-    { name: '程式設計（二）',     url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BDD10301.html' },
+    { name: '英美小說選讀', url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BEN21301.html' },
+  ],
+  4: [
+    { name: '飲食文學批判研究', url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BEN25801.html' },
+    { name: '程式設計（二）',   url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BDD10301.html' },
   ],
   5: [
     { name: '生成式人工智慧',  url: 'http://doc.sys.scu.edu.tw/teachplanHtml/1142/1142BDD22201.html' },
